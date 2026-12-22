@@ -1,5 +1,5 @@
 # samraddhithakre
-# Hi, I'm Sam! 👋
+# Hi, I'm Samraddhi 👋
 
 ### CSE Undergraduate | Aspiring Software Developer
 
@@ -25,7 +25,6 @@ I'm currently exploring programming and working on building my technical foundat
 - VS Code
 
 ### 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn profile here]
+- LinkedIn: https://www.linkedin.com/in/samraddhi-thakre-0528bb393/
 
----
-*Learning something new every day!*
+
